@@ -1,0 +1,1 @@
+laadukas f3 ku koitat ampuu ei toimi mitenkää
